@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="formularioGobierno.js" defer></script>
+    <link rel="Stylesheet" href="formularioGobierno.css">
+    <title>Formulario del gobierno</title>
+</head>
+<body>
+    
+    <!-- Cabecera de la página con el logo y el título de la sede electrónica. -->
+    <div class="caja-principal">
+        <div class="relleno-superior"></div>
+        <div class="caja-titulo-logo">
+            <div class="logo-Ministerio">
+                <img src="img/logo-Ministerio.jpg" alt="Logo del Ministerio de Educación y Formación Profesional">
+            </div>
+            <div class="titulo-sede-Electronica">
+                <h1>SEDE ELECTRÓNICA</h1>
+            </div>
+        </div>
+
+        <!-- Texto inferior de la cabecera que identifica al Ministerio. -->
+        <div class="relleno-inferior">
+            <p>Sede Electrónica - Ministerio de Educación, Formación Profesional y Deportes</p>
+        </div>
+        
+        <!-- Formulario principal. Antes de enviarlo se ejecuta la función que comprueba los datos introducidos. -->
+        <form id="formulariogobierno" onsubmit ="return validarFormulario();" novalidate>
+            <!-- DATOS - USUARIO -->
+            <!-- Apartado donde se solicitan los datos personales y de contacto del usuario. -->
+            <div class="caja-Datos-Usuario">
+                <div class="caja-Titulo-Datos-Usuario">
+                    <div class="titulo-Datos-Usuario">
+                        <h1>DATOS DEL USUARIO</h1>
+                    </div>
+                    <div class="relleno-Inferior-Titulo-Datos-Usuario"></div>
+                </div>
+
+                <div class="datos-Usuario">
+                    <!-- Campo para introducir el nombre del usuario. -->
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="nombre">Nombre: </label>
+                        </div>
+                        <input type="text" name="nombre" id="nombre" placeholder="Arkaitz" required>
+                        <p id="errorNombre"></p>
+                    </div>
+                    <br>
+
+                    <!-- Campos para introducir los apellidos del usuario. -->
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="primerApellido">Primer apellido: </label>
+                        </div>
+                        <input type="text" name="primerApellido" id="primerApellido" placeholder="Jiménez" required>
+                        <p id="errorPrimerApellido"></p>
+                    </div>
+                    <br>
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="segundoApellido">Segundo apellido: </label>
+                        </div>
+                        <input type="text" name="segundoApellido" id="segundoApellido" placeholder="Vega" >
+                        <p id="errorSegundoApellido"></p>
+                    </div>
+                    <br>
+
+                    <!-- Campo para seleccionar la fecha de nacimiento. -->
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="fechaNacimiento">Fecha de nacimiento: </label>
+                        </div>
+                        <input type="date" name="fechaNacimiento" id="fechaNacimiento" required>
+                        <p id="errorFechaNacimiento"></p>
+                    </div>
+                    <br>
+
+                    <!-- Selector del tipo de documento de identidad. -->
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="tipoDocumento">Tipo de documento: </label>
+                        </div>
+                        <select name="tipoDocumento" id="tipoDocumento" required>
+                            <option value="DNI" selected>DNI</option>
+                            <option value="NIE">NIE</option>
+                            <option value="Pasaporte">Pasaporte</option>
+                        </select>
+                        <p id="errorTipoDocumento"></p>
+                    </div>      
+                    <br>
+
+                    <!-- Campo para introducir el número del documento seleccionado. -->
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="numeroDocumento">Número de documento: </label>
+                        </div>
+                        <input type="text" name="numeroDocumento" id="numeroDocumento" placeholder="12345678A" required>
+                        <p id="errorNumeroDocumento"></p>
+                    </div>
+
+                    <!-- Aviso que explica para qué se utilizará el número de documento. -->
+                    <div class="mensaje-Aviso-Datos-Usuario">
+                        <div class="primera-Imagen-Aviso-Datos-Usuario">
+                            <img src="img/icono-informacion.png" alt="icono de mensaje de aviso">
+                        </div>
+                        <div class="texto-Aviso-Datos-Usuario">
+                            <label for="avisoNumeroDocumento">
+                            Este identificador se utilizará como usuario de acceso a la Sede
+                            electrónica.
+                            </label>
+                        </div>
+                    </div>
+                    <br><br>
+
+                    <!-- Campos para crear la contraseña y repetirla para comprobar que coinciden. -->
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="contraseña">Contraseña: </label>
+                        </div>
+                        <input type="password" name="contraseña" id="contraseña" placeholder="MiContraseña123" required>
+                        <img src="img/ojo-cerrado.png" alt="ver y ocultar contraseña" id="ojoContraseña">
+                        <p id="errorContraseña"></p>
+                    </div>
+                    <br>
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="contraseñaRepetida">Repetir contraseña: </label>
+                        </div>
+                        <input type="password" name="contraseñaRepetida" id="contraseñaRepetida" placeholder="MiContraseña123" required>
+                        <img src="img/ojo-cerrado.png" alt="ver y ocultar contraseña" id="ojoContraseñaRepetida">
+                        <p id="errorContraseñaRepetida"></p>
+                    </div>
+                    <br>
+
+                    <!-- Campo para introducir el número de soporte del documento de identidad. -->
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="numeroSoporte">Número de soporte/IDESP/IXESP: </label>
+                        </div>
+                        <input type="text" name="numeroSoporte" id="numeroSoporte" placeholder="AAA000000" required>
+                        <p id="errorNumeroSoporte"></p>
+                    </div>
+
+                    <!-- Información de ayuda sobre el número de soporte según el documento elegido. -->
+                    <div class="mensaje-Aviso-Datos-Usuario">
+                        <div class="segunda-Imagen-Aviso-Datos-Usuario">
+                            <img src="img/icono-informacion.png" alt="icono de mensaje de aviso">
+                        </div>
+                        <div class="texto-Aviso-Datos-Usuario">
+                            <label for="avisoNumeroSoporte">
+                                Si selecciona como Tipo de Documento DNI deberá informar el IDESP,
+                                si por el contrario selecciona NIE deberá informar el IXESP para que
+                                el Sistema pueda verificar sus Datos de Identidad con la Dirección
+                                General de la Policía.
+                                <br>
+                                <a href=https://sede.educacion.gob.es/dam/jcr:328d4bc3-ea5c-4d78-99a1-93ab4c2d669a/ayuda_identidad.pdf>Ver ayuda identidad</a>
+                                <br>
+                                Le recordamos en tal caso, que la información introducida en los
+                                campos <span class="datos-Usuario-Negrita">Nombre, Primor apellido y Segundo apellido (en caso de estar
+                                informado) deben ser EXACTAMENTE IGUALES a los existentes en su
+                                documento de identificación.</span>
+                            </label>
+                        </div>
+                    </div>
+                    <br>
+
+                    <!-- Información de ayuda sobre el número de soporte según el documento elegido. -->
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="correoElectronico">Correo electrónico: </label>
+                        </div>
+                        <input type="email" name="correoElectronico" id="correoElectronico" placeholder="arkaitz.jimenez@ejemplo.com" required>
+                        <p id="errorCorreoElectronico"></p>
+                    </div>
+                    <br>
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="correoElectronicoRepetido">Repetir correo electrónico: </label>
+                        </div>
+                        <input type="email" name="correoElectronicoRepetido" id="correoElectronicoRepetido" placeholder="arkaitz.jimenez@ejemplo.com" required>
+                        <p id="errorCorreoElectronicoRepetido"></p>
+                    </div>
+                    <br>
+
+                    <!-- Campo para introducir el teléfono móvil del usuario. -->
+                    <div class="campo">
+                        <div class="etiqueta-Datos-Usuario">
+                            <span>*</span>
+                            <label for="telefono">Teléfono movil: </label>
+                        </div>
+                        <input type="tel" name="telefono" id="telefono" placeholder="679856743" required>
+                        <p id="errorTelefono"></p>
+                    </div>
+
+                    <!-- Aviso sobre el uso del correo electrónico y el teléfono para recibir comunicaciones. -->
+                    <div class="mensaje-Aviso-Datos-Usuario">
+                        <div class="tercera-Imagen-Aviso-Datos-Usuario">
+                            <img src="img/icono-informacion.png" alt="icono de mensaje de aviso">
+                        </div>
+                        <div class="texto-Aviso-Datos-Usuario">
+                            <label for="avisoEmailTelefono">
+                            El correo electrónico y el teléfono móvil indicados se utilizarán
+                            para recibir comunicaciones relativas a los trámites implementados
+                            en esta sede electrónica.
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- DECLARACIONES - USUARIO -->
+            <!-- Apartado donde el usuario debe aceptar las declaraciones y el tratamiento de sus datos personales. -->
+            <div class="caja-Declaraciones-Usuario">
+                <div class="caja-Titulo-Declaraciones-Usuario">
+                    <div class="titulo-Declaraciones-Usuario">
+                        <h1>DECLARACIONES</h1>
+                    </div>
+                    <div class="relleno-Inferior-Titulo-Declaraciones-Usuario"></div>
+                </div>
+            
+                <div class="declaraciones-Usuario">
+                    <!-- Casilla para confirmar que los datos proporcionados son correctos. -->
+                    <div class="campo">
+                        <input type="checkbox" name="declararDatos" id="declararDatos" required>
+                        <div class="etiqueta-Declaraciones-Usuario">
+                            <span>*</span>
+                            <label for="declararDatos">Declaro que los datos que figuran en la solicitud de registro son
+                                ciertos, asumiendo en caso contrario, las responsabilidades que
+                                pudieran derivarse de su inexactitud y autorizando al Ministerio de
+                                Educación y Formación Profesional la consulta de los mismos en el
+                                Sistema de Verificación de Datos de Identidad de la Dirección
+                                General de la Policía.
+                            </label>
+                        </div>
+                    </div>
+                    <p id="errorDeclararDatos"></p>
+                    <br>
+
+                    <!-- Casilla para dar el consentimiento al tratamiento de los datos personales. -->
+                    <div class="campo">
+                        <input type="checkbox" name="darConsentimiento" id="darConsentimiento" required>
+                        <div class="etiqueta-Declaraciones-Usuario">
+                            <span>*</span>
+                            <label for="darConsentimiento">Doy mi consentimiento</label>
+                        </div>
+                    </div>
+                    <p id="errorDarConsentimiento"></p>
+
+                    <!-- Se muestra información sobre el consentimiento y el tratamiento de los datos. -->
+                    <div class="caja-Consentimiento">
+                        <div class="caja-1-Informacion">
+                            <div class="titulo-Informacion-Importante">
+                                <p>Información importante</p>
+                            </div>
+                            <div class="informacion-Importante">
+                                <label for="informacionImportante">
+                                    Al firmar esta petición queda establecido que usted presta su
+                                    consentimiento expreso al tratamiento de sus datos personales. Lea,
+                                    antes de firmar, la información básica.
+                                </label>
+                            </div>
+                        </div>
+                        <div class="caja-2-Informacion">
+                            <div class="titulo-Informacion-Basica">
+                                <p>Información básica</p>
+                            </div>
+                            <div class="informacion-Basica">
+                                <label for="informacionBasica">
+                                    Los datos personales recogidos serán incorporados en el registro de
+                                    actividades de tratamiento del Ministerio de Educación y Formación
+                                    Profesional denominado SEDE ELECTRÓNICA en cumplimiento del
+                                    Reglamento General de Protección de Datos
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Se detallan los aspectos principales relacionados con la protección de datos personales. -->
+                    <div class="caja-Informacion-Proteccion-Datos">
+                        <div class="apartado-Proteccion-Datos">
+                            <label for="responsableTratamiento"><span class="titulo-Apartado">● Responsable del tratamiento:</span> Subsecretaría de Educación y
+                                Formación Profesional
+                            </label>
+                        </div>
+                        <div class="apartado-Proteccion-Datos">
+                            <label for="finalidad"><span class="titulo-Apartado">● Finalidad:</span> Registro de los ciudadanos en la sede electrónica del
+                                Ministerio, para realizar trámites electrónicos de los que el
+                                ministerio es competente, comprendiendo todo el ciclo del trámite
+                                administrativo
+                            </label>
+                        </div>
+                        <div class="apartado-Proteccion-Datos">
+                            <label for="legitimacion"><span class="titulo-Apartado">● Legitimación:</span> Consentimiento del interesado y orden EDU/947/2010,
+                                de 13 de abril por la que se crea y regula el registro electrónico del Ministerio de Educación y Formación Profesional
+                            </label>
+                        </div>
+                        <div class="apartado-Proteccion-Datos">
+                            <label for="destinatario"><span class="titulo-Apartado">● Destinatarios:</span> No están previstos</label>
+                        </div>
+                        <div class="apartado-Proteccion-Datos">
+                            <label for="derechos"><span class="titulo-Apartado">● Derechos:</span> Acceso, rectificación, limitación del tratamiento,
+                                portabilidad de los datos, oposición y a no ser objeto de decisiones
+                                individualizadas.
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Enlace para consultar la información adicional sobre protección de datos. -->
+                    <div class="caja-Informacion-Adicional-Proteccion-Datos">
+                        <label for="informacionAdicional">Declaro que he leído la INFORMACIÓN BÁSICA referente a los derechos
+                            a ejercitar. Puede consultar la información adicional y detallada
+                            sobre protección de datos en enlace:
+                            <a href="https://sede.educacion.gob.es/registro-electronico/proteccion-datos">Protección de datos personales – Ministerio de Educación</a>
+                        </label>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Botón que permite enviar el formulario después de realizar las comprobaciones de validación de los campos. -->
+            <div class="boton-aceptar">
+                <button type="submit">Aceptar</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

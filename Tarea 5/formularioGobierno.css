@@ -1,0 +1,413 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: #EAF0F6;
+}
+
+.relleno-superior{
+    background-color: #174A75;
+    width: 100%;
+    height: 50px;
+}
+.caja-principal{
+    padding: 10px;
+    margin: 20px auto;
+    width: 80%;
+    background-color: #F5F7FA;
+}
+
+.caja-titulo-logo{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    font-size: 30px;
+    margin-top: 20px;
+    gap: 35px;
+    margin-bottom: 20px;
+}
+
+.logo-Ministerio{
+    width:50%;
+    height:150px;
+    flex-shrink:1;
+}
+
+.logo-Ministerio img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.titulo-sede-Electronica{
+    display: flex;
+    align-items: center;
+    width: 50%;
+}
+
+.titulo-sede-Electronica h1{
+    margin: 0;
+    font-size: 35px;
+}
+
+.relleno-inferior{
+    background-color: #174A75;
+    width: 100%;
+    height: 50px;
+    display:flex;
+    align-items:center;
+
+}
+
+.relleno-inferior p{
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    padding-left: 10px;
+}
+
+.caja-Datos-Usuario{
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.caja-Titulo-Datos-Usuario{
+    background-color: #D5E2ED;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+
+}
+
+.titulo-Datos-Usuario{
+    font-size: 12px;
+    padding-left: 5px;
+}
+
+.relleno-Inferior-Titulo-Datos-Usuario{
+    background-color: #174A75;
+    width: 100%;
+    height: 5px;
+    display:flex;
+    align-items:center;
+}
+
+.datos-Usuario{
+    margin-top: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 20px;
+
+}
+
+.campo{
+    display:flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+}
+
+.etiqueta-Datos-Usuario{
+    display: flex;
+    width: 253px;
+    text-align: right;
+    justify-content: flex-end;
+    gap: 5px;
+    flex-shrink: 1;
+}
+
+span{
+    color: red;
+    font-weight: bold;
+
+}
+
+label{
+    font-size: 15px;
+    font-weight: bold;
+    font-family: 'Arial', sans-serif;
+}
+
+input{
+    border: 1px solid black;
+    border-radius: 5px;
+    height: 25px;
+}
+
+input#fechaNacimiento{
+    width: 150px;
+}
+
+select#tipoDocumento{
+    width: 100px;
+    height: 25px;
+}
+
+input#correoElectronico{
+    width: 250px;
+}
+
+input#correoElectronicoRepetido{
+    width: 250px;
+}
+
+input#telefono{
+    width: 100px;
+}
+
+.mensaje-Aviso-Datos-Usuario{
+    background-color: #EAF2F8;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 50%;
+    border: 1px solid;
+    margin: 10px 0 0 263px;
+    padding-left: 10px;
+    gap: 10px;
+    
+
+
+}
+
+.primera-Imagen-Aviso-Datos-Usuario{
+    width: 2%;
+    flex-shrink: 1;
+    
+}
+
+.segunda-Imagen-Aviso-Datos-Usuario{
+    width: 2%;
+    flex-shrink: 1;
+    margin-bottom: 115px;
+    
+}
+
+.tercera-Imagen-Aviso-Datos-Usuario{
+    width: 2%;
+    flex-shrink: 1;
+    margin-bottom: 20px;
+    
+}
+
+.primera-Imagen-Aviso-Datos-Usuario img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.segunda-Imagen-Aviso-Datos-Usuario img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.tercera-Imagen-Aviso-Datos-Usuario img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.texto-Aviso-Datos-Usuario{
+    width: 98%;
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#ojoContraseña{
+    width: 25px;
+    cursor: pointer;
+}
+
+#ojoContraseñaRepetida{
+    width: 25px;
+    cursor: pointer;
+}
+
+
+span.datos-Usuario-Negrita{
+    font-weight: bold;
+    color: black;
+}
+
+label[for="avisoNumeroDocumento"]{
+    font-weight: normal;
+}
+
+label[for="avisoNumeroSoporte"]{
+    font-weight: normal;
+}
+
+label[for="avisoEmailTelefono"]{
+    font-weight: normal;
+}
+
+/*DECLARACIONES - USUARIO*/
+
+.caja-Declaraciones-Usuario{
+    background-color: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid;
+}
+
+.caja-Titulo-Declaraciones-Usuario{
+    background-color: #D5E2ED;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    
+
+}
+
+.titulo-Declaraciones-Usuario{
+    font-size: 12px;
+    padding-left: 5px;
+}
+
+.relleno-Inferior-Titulo-Declaraciones-Usuario{
+    background-color: #174A75;
+    width: 100%;
+    height: 5px;
+    display:flex;
+    align-items:center;
+}
+
+.declaraciones-Usuario{
+    margin-top: 20px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 20px;
+}
+
+.etiqueta-Declaraciones-Usuario{
+    display: flex;
+    text-align: justify;
+    justify-content: flex-start;
+    gap: 5px;
+    flex-shrink: 1;
+}
+
+.caja-Consentimiento{
+    display: flex;
+    flex-direction: column;
+    padding-left: 125px;
+    gap: 15px;
+}
+
+.titulo-Informacion-Importante{
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    
+}
+
+.informacion-Importante{
+    text-align: justify;
+    align-items: center;
+}
+
+label[for="informacionImportante"]{
+    font-weight: normal;
+}
+
+.titulo-Informacion-Basica{
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    
+}
+
+.informacion-Basica{
+    text-align: justify;
+    align-items: center;
+}
+
+label[for="informacionBasica"]{
+    font-weight: normal;
+}
+
+.caja-Informacion-Proteccion-Datos{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+    margin-top: 25px;
+}
+
+.apartado-Proteccion-Datos{
+    padding: 10px;
+}
+
+.titulo-Apartado{
+    color: #174A75;
+}
+
+label[for="responsableTratamiento"]{
+    font-weight: normal;
+}
+
+label[for="finalidad"]{
+    font-weight: normal;
+}
+
+label[for="legitimacion"]{
+    font-weight: normal;
+}
+
+label[for="destinatario"]{
+    font-weight: normal;
+}
+
+label[for="derechos"]{
+    font-weight: normal;
+}
+
+.caja-Informacion-Adicional-Proteccion-Datos{
+    display: flex;
+    align-items: center;
+    text-align: justify;
+    justify-content: center;
+    margin-top: 35px;
+}
+
+.boton-aceptar{
+    display:flex;
+    align-items: center;
+    text-align: center;
+    justify-content: flex-end;
+    padding-right: 18px;
+}
+
+button {
+    height: 35px;
+    width: 75px;
+    border-radius: 5px;
+    background-color: #174A75;
+    color: white;
+    text-align: center;
+    transition: transform 0.1s ease;
+}
+
+button:active{
+    transform: scale(0.80);
+}
+
+button:hover{
+    cursor: pointer;
+}
+
