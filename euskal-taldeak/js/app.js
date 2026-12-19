@@ -1,16 +1,17 @@
+let titulo = document.getElementById("titulo");
 let contador = document.getElementById("contador");
 let formulario = document.getElementById("formulario-grupo");
 let nombreGrupo = document.getElementById("nombre-grupo");
 let estiloGrupo = document.getElementById("estilo-grupo");
 let mensaje = document.getElementById("mensaje");
-let botonResaltar = document.getElementById("btn-resaltar");
-let botonLimpiar = document.getElementById("btn-limpiar");
-let listaGrupo = document.getElementById("lista-grupos");
+let btnResaltar = document.getElementById("btn-resaltar");
+let btnLimpiar = document.getElementById("btn-limpiar");
+let listaGrupos = document.getElementById("lista-grupos");
 
 function anadirGrupo(nombre, estilo){
     let li = document.createElement("li");
     li.textContent = nombre + " (" + estilo + ")";
-    listaGrupo.appendChild(li);
+    listaGrupos.appendChild(li);
 }
 
 anadirGrupo("Kortatu", "Punk");
@@ -32,11 +33,23 @@ formulario.addEventListener("submit", function (event) {
         anadirGrupo(nombre, estilo);
         nombreGrupo.value = "";
 
-        contador.textContent = "Total de grupos: " + listaGrupo.children.length;
+        contador.textContent = "Total de grupos: " + listaGrupos.children.length;
 
         mensaje.textContent = "Grupo añadido correctamente"
         mensaje.style.color = "green";
     }
     
 
+});
+
+btnResaltar.addEventListener("click", function () {
+    // Aquí va vuestro código
+    titulo.className = titulo.className === "destacado" ? "" : "destacado";
+});
+
+btnLimpiar.addEventListener("click", function () {
+    // Aquí va vuestro código
+    listaGrupos.innerHTML = "";
+    contador.textContent = "Total de grupos: 0";
+    mensaje.textContent = "";
 });
